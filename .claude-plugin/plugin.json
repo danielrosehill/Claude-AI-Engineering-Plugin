@@ -1,6 +1,6 @@
 {
   "name": "ai-engineering",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prompt engineering primitives (craft, eval, catalog, version) with library and factory variant scaffolds. Ships commands for drafting, evaluating, cataloguing, and versioning prompts plus a provisioning skill for a fresh prompt workspace.",
   "author": {
     "name": "Daniel Rosehill",

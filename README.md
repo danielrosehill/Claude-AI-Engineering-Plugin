@@ -53,6 +53,10 @@ Via the danielrosehill marketplace:
 /plugin install ai-engineering
 ```
 
+## Complementary plugins
+
+- [`prompt-engineering-library`](https://github.com/danielrosehill/Prompt-Engineering-Library): 71 meta-prompts (generate, edit, analyse and format prompts) and 10 snippets, with skills to improve, generate and assemble prompts. Install: `claude plugins install prompt-engineering-library@danielrosehill`.
+
 ## License
 
 MIT.
